@@ -1,0 +1,107 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #E0F7FA;
+  color: #333;
+  margin: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background: #4DB6AC;
+  padding: 1rem 2rem;
+}
+.navbar .logo { color: #fff; font-size: 1.6rem; font-weight: bold; }
+.navbar .nav-links { list-style: none; display: flex; }
+.navbar .nav-links li { margin-left: 20px; }
+.navbar .nav-links a { color: #fff; text-decoration: none; }
+.navbar .nav-links a.active { font-weight: bold; border-bottom: 2px solid #004D40; }
+
+.auth-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 20px;
+}
+.auth-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+  width: 450px; /* wider so hospital fields fit */
+  max-width: 95%; /* responsive control */
+  text-align: left;
+}
+.auth-card.hidden { display: none; }
+.auth-card h1 {
+  text-align: center;
+  margin-bottom: 1rem;
+  color: #004D40;
+}
+.auth-card form { display: flex; flex-direction: column; }
+.auth-card label { margin-top: 10px; font-weight: 600; color: #333; }
+.auth-card input,
+.auth-card select {
+  padding: 10px;
+  margin-top: 6px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+.submit-btn {
+  margin-top: 20px;
+  padding: 12px;
+  background: #004D40;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.3s ease;
+}
+.submit-btn:hover { background: #00695C; }
+
+/* Hospital-only fields box */
+#hospitalFields {
+  margin-top: 20px;
+  padding: 15px;
+  background: #f9fbe7;
+  border: 1px solid #cddc39;
+  border-radius: 8px;
+}
+#hospitalFields label {
+  font-weight: 500;
+  margin-top: 8px;
+}
+#hospitalFields input {
+  margin-bottom: 12px;
+}
+
+/* Grid layout for bed counts */
+#hospitalFields .bed-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+#hospitalFields .bed-grid div {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Links */
+.auth-card p {
+  text-align: center;
+  margin-top: 15px;
+}
+.auth-card a {
+  color: #00796B;
+  text-decoration: none;
+  font-weight: 500;
+}
+.auth-card a:hover { text-decoration: underline; }
+
+/* Utility hidden class */
+.hidden { display: none; }

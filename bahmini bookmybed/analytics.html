@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Analytics | BookMyBed</title>
+    <link rel="stylesheet" href="./analytics.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">BookMyBed</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="hospitals.html">Hospitals</a></li>
+          <li><a href="bookings.html">Bookings</a></li>
+          <li><a href="records.html">Records</a></li>
+          <li><a href="analytics.html" class="active">Analytics</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="analytics-section">
+      <h1>Hospital Analytics Dashboard</h1>
+      <div class="chart-container">
+        <canvas id="bedDemandChart"></canvas>
+      </div>
+      <div class="chart-container">
+        <canvas id="outbreakChart"></canvas>
+      </div>
+      <div class="chart-container">
+        <canvas id="bookingTrendChart"></canvas>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 BookMyBed | Analytics Module</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+    <script type="module" src="./analytics.js"></script>
+  </body>
+</html>

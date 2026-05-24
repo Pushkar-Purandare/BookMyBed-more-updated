@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hospitals | BookMyBed</title>
+    <link rel="stylesheet" href="./hospitals.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">BookMyBed</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="hospitals.html" class="active">Hospitals</a></li>
+          <li><a href="bookings.html">Bookings</a></li>
+          <li><a href="records.html">Records</a></li>
+          <li><a href="analytics.html">Analytics</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hospital-list">
+      <h1>Available Hospitals</h1>
+      <div class="filters">
+        <input
+          type="text"
+          id="searchHospital"
+          placeholder="Search hospital by name..."
+        />
+        <select id="filterRisk">
+          <option value="">All Risk Levels</option>
+          <option value="Low">Low</option>
+          <option value="Medium">Medium</option>
+          <option value="High">High</option>
+        </select>
+      </div>
+
+      <table id="hospitalTable">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Location</th>
+            <th>General Beds</th>
+            <th>ICU Beds</th>
+            <th>Test Beds</th>
+            <th>Risk Level</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Rows will be populated via hospitals.js -->
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 BookMyBed | Hospitals Module</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+    <script type="module" src="./hospitals.js"></script>
+  </body>
+</html>

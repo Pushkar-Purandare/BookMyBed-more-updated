@@ -1,0 +1,109 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #E0F7FA;
+  color: #333;
+  margin: 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background: #4DB6AC;
+  padding: 1rem 2rem;
+}
+.navbar .logo {
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+}
+.navbar .nav-links li {
+  margin-left: 20px;
+}
+.navbar .nav-links a {
+  color: #fff;
+  text-decoration: none;
+}
+.navbar .nav-links a.active {
+  font-weight: bold;
+  border-bottom: 2px solid #004D40;
+}
+
+/* Booking Form */
+.booking-section {
+  padding: 2rem;
+  text-align: center;
+}
+.booking-card {
+  background: #fff;
+  max-width: 500px;
+  margin: auto;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+.booking-card form {
+  display: flex;
+  flex-direction: column;
+}
+.booking-card label {
+  margin-top: 10px;
+  font-weight: 500;
+}
+.booking-card input, .booking-card select {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.submit-btn {
+  margin-top: 20px;
+  padding: 12px;
+  background: #004D40;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.submit-btn:hover {
+  background: #00695C;
+}
+
+/* My Bookings Table */
+.my-bookings {
+  padding: 2rem;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+table th, table td {
+  padding: 12px;
+  text-align: center;
+}
+table th {
+  background: #4DB6AC;
+  color: #fff;
+}
+table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+.cancel-btn {
+  background: #e53935;
+  color: #fff;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.cancel-btn:hover {
+  background: #c62828;
+}

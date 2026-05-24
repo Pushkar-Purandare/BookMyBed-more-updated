@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookMyBed | Home</title>
+    <link rel="stylesheet" href="./index.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">BookMyBed</div>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="hospitals.html">Hospitals</a></li>
+          <li><a href="bookings.html">Bookings</a></li>
+          <li><a href="records.html">Records</a></li>
+          <li><a href="analytics.html">Analytics</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <h1>Welcome to BookMyBed</h1>
+      <p>Your trusted platform for hospital bed booking and patient records.</p>
+      <a href="login.html" class="cta-btn">Get Started</a>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+      <h2>Hospital Zones</h2>
+      <div id="map-container"></div>
+      <button id="toggleMap">Maximize</button>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+      <h2>Why Choose BookMyBed?</h2>
+      <div class="feature-grid">
+        <div class="feature-card">
+          <h3>Hospital Search</h3>
+          <p>Find hospitals with available beds instantly.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Easy Bookings</h3>
+          <p>Reserve beds with a simple, secure process.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Patient Records</h3>
+          <p>Maintain and access patient records seamlessly.</p>
+        </div>
+        <div class="feature-card">
+          <h3>Analytics</h3>
+          <p>Track demand and outbreak trends with live charts.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 BookMyBed | All Rights Reserved</p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+    <script type="module" src="./index.js"></script>
+  </body>
+</html>

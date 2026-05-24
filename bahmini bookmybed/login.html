@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | BookMyBed</title>
+    <link rel="stylesheet" href="./login.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">BookMyBed</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="hospitals.html">Hospitals</a></li>
+          <li><a href="bookings.html">Bookings</a></li>
+          <li><a href="records.html">Records</a></li>
+          <li><a href="analytics.html">Analytics</a></li>
+          <li><a href="login.html" class="active">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="auth-section">
+      <!-- LOGIN CARD -->
+      <div class="auth-card" id="loginCard">
+        <h1>Login</h1>
+        <label for="loginRole">Login as:</label>
+        <select id="loginRole">
+          <option value="patient">Patient</option>
+          <option value="hospital">Hospital</option>
+        </select>
+
+        <form id="loginForm">
+          <label>Email</label>
+          <input type="email" id="loginEmail" required />
+          <label>Password</label>
+          <input type="password" id="loginPassword" required />
+          <button type="submit" class="submit-btn">Login</button>
+        </form>
+
+        <p>
+          Don’t have an account? <a href="#" id="showRegister">Register here</a>
+        </p>
+      </div>
+
+      <!-- REGISTER CARD -->
+      <div class="auth-card hidden" id="registerCard">
+        <h1>Register</h1>
+        <label for="registerRole">Register as:</label>
+        <select id="registerRole">
+          <option value="patient">Patient</option>
+          <option value="hospital">Hospital</option>
+        </select>
+
+        <form id="registerForm">
+          <label>Email</label>
+          <input type="email" id="registerEmail" required />
+          <label>Password</label>
+          <input type="password" id="registerPassword" required />
+
+          <!-- Hospital-only fields -->
+          <div id="hospitalFields" class="hidden">
+            <label>Hospital Name</label>
+            <input type="text" id="hospitalName" />
+            <label>Location</label>
+            <input type="text" id="hospitalLocation" />
+            <label>General Beds</label>
+            <input type="number" id="general_total" />
+            <label>ICU Beds</label>
+            <input type="number" id="icu_total" />
+            <label>Test Beds</label>
+            <input type="number" id="test_total" />
+          </div>
+
+          <button type="submit" class="submit-btn">Register</button>
+        </form>
+
+        <p>
+          Already have an account? <a href="#" id="showLogin">Login here</a>
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 BookMyBed | Authentication Module</p>
+    </footer>
+    <script type="module" src="./login.js"></script>
+  </body>
+</html>

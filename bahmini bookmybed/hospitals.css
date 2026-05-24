@@ -1,0 +1,110 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #E0F7FA; /* soft aqua background */
+  color: #333;
+  margin: 0;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #4DB6AC; /* teal */
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+.navbar .logo {
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: bold;
+}
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+}
+.navbar .nav-links li {
+  margin-left: 20px;
+}
+.navbar .nav-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.navbar .nav-links a:hover {
+  color: #004D40; /* deep navy accent */
+}
+.navbar .nav-links a.active {
+  font-weight: bold;
+  border-bottom: 2px solid #004D40;
+}
+
+/* Hospital Section */
+.hospital-list {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+.hospital-list h1 {
+  text-align: center;
+  color: #004D40; /* deep navy */
+  margin-bottom: 1.5rem;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+.filters input, .filters select {
+  padding: 10px;
+  margin: 0 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.3s;
+}
+.filters input:focus, .filters select:focus {
+  border-color: #4DB6AC;
+  outline: none;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+table th, table td {
+  padding: 12px;
+  text-align: center;
+}
+table th {
+  background: #4DB6AC; /* teal header */
+  color: #fff;
+  font-weight: 600;
+}
+table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+table tr:hover {
+  background: #B2DFDB; /* lighter teal hover */
+  transition: background 0.3s;
+}
+
+/* Buttons */
+.book-btn {
+  background: #004D40; /* deep navy */
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.book-btn:hover {
+  background: #00695C; /* lighter navy */
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Records | BookMyBed</title>
+    <link rel="stylesheet" href="./records.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <div class="logo">BookMyBed</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="hospitals.html">Hospitals</a></li>
+          <li><a href="bookings.html">Bookings</a></li>
+          <li><a href="records.html" class="active">Records</a></li>
+          <li><a href="analytics.html">Analytics</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="records-section">
+      <h1>Patient Records</h1>
+      <div class="record-card">
+        <form id="recordForm">
+          <label>Patient Name</label>
+          <input type="text" id="recordName" required />
+
+          <label>Hospital</label>
+          <select id="recordHospital" required>
+            <option value="">-- Choose Hospital --</option>
+          </select>
+
+          <label>Diagnosis</label>
+          <input type="text" id="diagnosis" required />
+
+          <label>Admission Date</label>
+          <input type="date" id="admissionDate" required />
+
+          <label>Discharge Date</label>
+          <input type="date" id="dischargeDate" />
+
+          <button type="submit" class="submit-btn">Save Record</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="records-list">
+      <h2>All Records</h2>
+      <table id="recordsTable">
+        <thead>
+          <tr>
+            <th>Patient</th>
+            <th>Hospital</th>
+            <th>Diagnosis</th>
+            <th>Admission</th>
+            <th>Discharge</th>
+            <th>Delete</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Populated dynamically -->
+        </tbody>
+      </table>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 BookMyBed | Records Module</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+    <script type="module" src="./records.js"></script>
+  </body>
+</html>

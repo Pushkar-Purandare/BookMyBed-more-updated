@@ -1,0 +1,36 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #E0F7FA;
+  color: #333;
+  margin: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background: #4DB6AC;
+  padding: 1rem 2rem;
+}
+.navbar .logo { color: #fff; font-size: 1.6rem; font-weight: bold; }
+.navbar .nav-links { list-style: none; display: flex; }
+.navbar .nav-links li { margin-left: 20px; }
+.navbar .nav-links a { color: #fff; text-decoration: none; }
+.navbar .nav-links a.active { font-weight: bold; border-bottom: 2px solid #004D40; }
+
+.analytics-section {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+.chart-container {
+  background: #fff;
+  padding: 1.5rem;
+  margin: 1.5rem 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+canvas {
+  width: 100% !important;
+  height: 400px !important;
+}
